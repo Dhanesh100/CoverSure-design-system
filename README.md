@@ -21,7 +21,7 @@ The coded CoverSure design system (CoverSure UI), its docs, and the full record 
 <script src="https://cdn.jsdelivr.net/gh/Dhanesh100/CoverSure-design-system@2.7.0/dist/coversure-format.js"></script>
 <script src="https://cdn.jsdelivr.net/gh/Dhanesh100/CoverSure-design-system@2.7.0/dist/coversure-celebrate.js" defer></script>
 ```
-Pin the version (`@2.7.0`) so screens never change by surprise. The jsDelivr links work once the matching tag (`v2.7.0`) exists on GitHub.
+Pin the version (`@2.7.0`) so screens never change by surprise. Version links work once the release tag exists on GitHub (*Releases → Draft a new release → tag `v2.7.0` on `main`*). Until then, use `@main` (always the latest; jsDelivr may cache it for up to 12 hours).
 
 ## What's in the repo
 | Path | What |

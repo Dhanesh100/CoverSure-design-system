@@ -18,5 +18,5 @@ Run by a daily scheduled Claude task. Follow these steps exactly. If nothing cha
 4. Read the version label in `index.html` (`<span class="d-ver">vX.Y.Z</span>`) and the Releases table on the Introduction page. Add any new release to `CHANGELOG.md`.
 5. From changed project notes and new chats, add new decisions to `DECISIONS.md` (with date), update `OPEN-QUESTIONS.md` (remove answered ones, add new ones), add a dated entry to `docs/DISCUSSIONS.md`, and copy changed notes into `docs/history/`. Only record what the designer actually said or decided; never invent.
 6. Update `.sync/state.json` (version, file hashes, `last_sync`).
-7. Commit with a message like `Sync 2.8.0: <one-line summary>`, tag `vX.Y.Z` if the version changed, and push (`-c push.negotiate=true`). If the push is refused, report that the Claude GitHub App needs access to this repo.
+7. Commit with a message like `Sync 2.8.0: <one-line summary>` and push `main` (`-c push.negotiate=true`). If the version changed, also try `git push origin refs/tags/vX.Y.Z`; the Claude session proxy may drop tag pushes, so if it fails, say in the report that the owner should create release `vX.Y.Z` on GitHub (Releases → Draft a new release → tag on `main`). If the branch push is refused, report that the Claude GitHub App needs access to this repo.
 8. Report in a few lines what changed.
