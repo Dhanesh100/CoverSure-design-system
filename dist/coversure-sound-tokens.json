@@ -1,0 +1,178 @@
+{
+  "$meta": {
+    "version": "2.6.0",
+    "source": "uisfx 0.4.0 (https://uisfx.com)",
+    "license": "CC0-1.0",
+    "files": "dist/assets/sounds/<cue>.mp3"
+  },
+  "master": 0.5,
+  "cooldownMs": 80,
+  "defaultOn": {
+    "web": false,
+    "mobile": true
+  },
+  "cue": {
+    "press": {
+      "file": "press.mp3",
+      "from": "soft/press",
+      "durationMs": 267,
+      "volume": 0.2,
+      "haptic": "light",
+      "loop": false,
+      "moment": "Primary button commits an action"
+    },
+    "select": {
+      "file": "select.mp3",
+      "from": "minimal/select",
+      "durationMs": 242,
+      "volume": 0.2,
+      "haptic": "selection",
+      "loop": false,
+      "moment": "Option picked"
+    },
+    "toggle-on": {
+      "file": "toggle-on.mp3",
+      "from": "minimal/toggle-on",
+      "durationMs": 258,
+      "volume": 0.2,
+      "haptic": "light",
+      "loop": false,
+      "moment": "Switch turned on"
+    },
+    "toggle-off": {
+      "file": "toggle-off.mp3",
+      "from": "minimal/toggle-off",
+      "durationMs": 250,
+      "volume": 0.18,
+      "haptic": "light",
+      "loop": false,
+      "moment": "Switch turned off"
+    },
+    "open": {
+      "file": "open.mp3",
+      "from": "soft/open",
+      "durationMs": 488,
+      "volume": 0.18,
+      "haptic": null,
+      "loop": false,
+      "moment": "Sheet, popover or menu opens"
+    },
+    "close": {
+      "file": "close.mp3",
+      "from": "soft/close",
+      "durationMs": 470,
+      "volume": 0.17,
+      "haptic": null,
+      "loop": false,
+      "moment": "Sheet, popover or menu closes"
+    },
+    "swipe": {
+      "file": "swipe.mp3",
+      "from": "minimal/swipe",
+      "durationMs": 320,
+      "volume": 0.14,
+      "haptic": "selection",
+      "loop": false,
+      "moment": "Card swiped"
+    },
+    "progress-step": {
+      "file": "progress-step.mp3",
+      "from": "soft/progress-step",
+      "durationMs": 336,
+      "volume": 0.12,
+      "haptic": "selection",
+      "loop": false,
+      "moment": "Journey moves to the next step"
+    },
+    "copy": {
+      "file": "copy.mp3",
+      "from": "minimal/copy",
+      "durationMs": 258,
+      "volume": 0.15,
+      "haptic": "light",
+      "loop": false,
+      "moment": "Copied"
+    },
+    "send": {
+      "file": "send.mp3",
+      "from": "soft/send",
+      "durationMs": 542,
+      "volume": 0.2,
+      "haptic": "light",
+      "loop": false,
+      "moment": "Shared or sent"
+    },
+    "delete": {
+      "file": "delete.mp3",
+      "from": "minimal/delete",
+      "durationMs": 396,
+      "volume": 0.22,
+      "haptic": "medium",
+      "loop": false,
+      "moment": "Removed"
+    },
+    "notification": {
+      "file": "notification.mp3",
+      "from": "soft/notification",
+      "durationMs": 714,
+      "volume": 0.2,
+      "haptic": null,
+      "loop": false,
+      "moment": "Non-urgent info arrives"
+    },
+    "success": {
+      "file": "success.mp3",
+      "from": "soft/success",
+      "durationMs": 901,
+      "volume": 0.23,
+      "haptic": "success",
+      "loop": false,
+      "moment": "Task succeeded"
+    },
+    "warning": {
+      "file": "warning.mp3",
+      "from": "soft/warning",
+      "durationMs": 822,
+      "volume": 0.22,
+      "haptic": "warning",
+      "loop": false,
+      "moment": "Needs review"
+    },
+    "error": {
+      "file": "error.mp3",
+      "from": "soft/error",
+      "durationMs": 758,
+      "volume": 0.22,
+      "haptic": "error",
+      "loop": false,
+      "moment": "Task failed"
+    },
+    "complete": {
+      "file": "complete.mp3",
+      "from": "soft/complete",
+      "durationMs": 977,
+      "volume": 0.24,
+      "haptic": "success",
+      "loop": false,
+      "moment": "Multi-step flow finished"
+    },
+    "purchase": {
+      "file": "purchase.mp3",
+      "from": "glass/purchase",
+      "durationMs": 960,
+      "volume": 0.22,
+      "haptic": "success",
+      "loop": false,
+      "moment": "Money moment confirmed"
+    },
+    "loading": {
+      "file": "loading.mp3",
+      "from": "minimal/loading",
+      "durationMs": 1200,
+      "volume": 0.1,
+      "haptic": null,
+      "loop": true,
+      "moment": "Long wait (> 2 s), looped quietly"
+    }
+  }
+}

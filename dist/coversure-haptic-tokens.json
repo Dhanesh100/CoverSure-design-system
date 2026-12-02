@@ -1,0 +1,103 @@
+{
+  "$meta": {
+    "name": "CoverSure UI haptics",
+    "version": "2.6.0",
+    "web": "navigator.vibrate pattern in ms (Android browsers only; iOS browsers have no web haptics)"
+  },
+  "cooldownMs": 80,
+  "defaultOn": {
+    "web": true,
+    "mobile": true
+  },
+  "haptic": {
+    "selection": {
+      "when": "A value ticks a step: chip, option tile/card, amount chip, date slot, segmented control, carousel snap",
+      "ios": "UISelectionFeedbackGenerator / SwiftUI .selection",
+      "android": "HapticFeedbackConstants.CLOCK_TICK",
+      "expo": "Haptics.selectionAsync()",
+      "web": [
+        8
+      ]
+    },
+    "light": {
+      "when": "Something commits: primary CTA, toggle, copy, share, sheet detent or drag snaps",
+      "ios": "UIImpactFeedbackGenerator(style: .light) / SwiftUI .impact(weight: .light)",
+      "android": "HapticFeedbackConstants.VIRTUAL_KEY",
+      "expo": "Haptics.impactAsync(ImpactFeedbackStyle.Light)",
+      "web": [
+        12
+      ]
+    },
+    "medium": {
+      "when": "Destructive or heavy action: remove member, delete document",
+      "ios": "UIImpactFeedbackGenerator(style: .medium) / SwiftUI .impact(weight: .medium)",
+      "android": "HapticFeedbackConstants.LONG_PRESS",
+      "expo": "Haptics.impactAsync(ImpactFeedbackStyle.Medium)",
+      "web": [
+        22
+      ]
+    },
+    "success": {
+      "when": "Outcome confirmed by the server: payment done, policy bought, claim submitted, OTP verified, call scheduled",
+      "ios": "UINotificationFeedbackGenerator .success / SwiftUI .success",
+      "android": "HapticFeedbackConstants.CONFIRM (API 30+, else VIRTUAL_KEY)",
+      "expo": "Haptics.notificationAsync(NotificationFeedbackType.Success)",
+      "web": [
+        12,
+        70,
+        18
+      ]
+    },
+    "warning": {
+      "when": "Needs review: missing detail, cover gap found",
+      "ios": "UINotificationFeedbackGenerator .warning / SwiftUI .warning",
+      "android": "HapticFeedbackConstants.LONG_PRESS",
+      "expo": "Haptics.notificationAsync(NotificationFeedbackType.Warning)",
+      "web": [
+        20,
+        90,
+        20
+      ]
+    },
+    "error": {
+      "when": "Failed: payment failed, wrong OTP, form error on submit",
+      "ios": "UINotificationFeedbackGenerator .error / SwiftUI .error",
+      "android": "HapticFeedbackConstants.REJECT (API 30+, else LONG_PRESS)",
+      "expo": "Haptics.notificationAsync(NotificationFeedbackType.Error)",
+      "web": [
+        30,
+        60,
+        30,
+        60,
+        30
+      ]
+    },
+    "none": {
+      "when": "No haptic: sheets opening/closing, scrolling, typing, navigation, incoming toasts, loading",
+      "ios": "—",
+      "android": "—",
+      "expo": "—",
+      "web": null
+    }
+  },
+  "soundCue": {
+    "press": "light",
+    "select": "selection",
+    "toggle-on": "light",
+    "toggle-off": "light",
+    "open": "none",
+    "close": "none",
+    "swipe": "selection",
+    "progress-step": "selection",
+    "copy": "light",
+    "send": "light",
+    "delete": "medium",
+    "notification": "none",
+    "success": "success",
+    "warning": "warning",
+    "error": "error",
+    "complete": "success",
+    "purchase": "success",
+    "loading": "none"
+  }
+}
